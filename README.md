@@ -58,3 +58,18 @@ favicon.*                  图标
 - 这里是「能不能进得去」，不是「跑得多流畅」。软件渲染帧率个位数是常态。
 - 仍然要求浏览器**能给出 WebGL2**。Chrome 90–109 在无 GPU 时由 SwiftShader 提供 WebGL2，所以成立；Win7 的 Edge 109 之类给不出 WebGL2 的环境，本版本只会给出诊断面板，不会变出渲染能力。
 - 游戏内容版权归原作者「土豆味小哲」；Minecraft 素材归 Mojang / Microsoft。
+
+## WebGL1 回退：做到哪一步了（2026-12-09 实测）
+
+`tools/gl1shim.js` 是回退垫片：`getContext('webgl2')` 失败时退到 `webgl`，并补齐 `createVertexArray`（走 `OES_vertex_array_object`）、`drawElementsInstanced`、`drawBuffers`，编译前把 GLSL 300 es 机械降级成 100。
+
+在 `--disable-webgl2` 的 Chrome 里实测的结果：
+
+- 上下文回退**成功**（`__YYMC_GL1 === true`）
+- 30 段着色器里 **13 段可机械转换**
+- **第一堵墙**：`ERROR: 0:4: 'a_tex' : syntax error` —— 顶点属性用的是 `uvec2 a_tex`（纹理层号），WebGL1 没有整数顶点属性
+- 其余阻塞：`flat` 限定符 10 处、`uint` 9 处、`sampler2DArray` 5 处、`texelFetch` 2 处
+
+也就是说：**回退的架子通了，但纹理系统要重做**（整数属性 → float 编码；纹理数组 → 图集或按页拆 draw），这不是改几句 shader 能完成的。
+
+审计明细见 `docs_webgl1_audit.json`。

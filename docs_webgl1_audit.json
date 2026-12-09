@@ -1,0 +1,240 @@
+[
+ {
+  "i": 0,
+  "kind": "vs",
+  "len": 1010,
+  "blocked": [
+   "flat",
+   "layoutLocation",
+   "uint",
+   "uvec2"
+  ]
+ },
+ {
+  "i": 1,
+  "kind": "fs",
+  "len": 2056,
+  "blocked": [
+   "ArrayTexture",
+   "flat",
+   "uint"
+  ]
+ },
+ {
+  "i": 2,
+  "kind": "vs",
+  "len": 979,
+  "blocked": [
+   "layoutLocation"
+  ]
+ },
+ {
+  "i": 3,
+  "kind": "fs",
+  "len": 966,
+  "blocked": []
+ },
+ {
+  "i": 4,
+  "kind": "vs",
+  "len": 191,
+  "blocked": []
+ },
+ {
+  "i": 5,
+  "kind": "fs",
+  "len": 875,
+  "blocked": []
+ },
+ {
+  "i": 6,
+  "kind": "vs",
+  "len": 215,
+  "blocked": [
+   "layoutLocation"
+  ]
+ },
+ {
+  "i": 7,
+  "kind": "fs",
+  "len": 266,
+  "blocked": []
+ },
+ {
+  "i": 8,
+  "kind": "vs",
+  "len": 572,
+  "blocked": [
+   "flat",
+   "layoutLocation",
+   "uint",
+   "uvec2"
+  ]
+ },
+ {
+  "i": 9,
+  "kind": "fs",
+  "len": 592,
+  "blocked": [
+   "ArrayTexture",
+   "flat",
+   "uint"
+  ]
+ },
+ {
+  "i": 10,
+  "kind": "vs",
+  "len": 352,
+  "blocked": [
+   "layoutLocation"
+  ]
+ },
+ {
+  "i": 11,
+  "kind": "fs",
+  "len": 317,
+  "blocked": []
+ },
+ {
+  "i": 12,
+  "kind": "vs",
+  "len": 113,
+  "blocked": []
+ },
+ {
+  "i": 13,
+  "kind": "fs",
+  "len": 219,
+  "blocked": [
+   "ArrayTexture",
+   "uint"
+  ]
+ },
+ {
+  "i": 14,
+  "kind": "vs",
+  "len": 350,
+  "blocked": [
+   "flat",
+   "layoutLocation"
+  ]
+ },
+ {
+  "i": 15,
+  "kind": "fs",
+  "len": 188,
+  "blocked": [
+   "flat"
+  ]
+ },
+ {
+  "i": 16,
+  "kind": "vs",
+  "len": 1821,
+  "blocked": [
+   "flat",
+   "layoutLocation",
+   "texelFetch",
+   "uint",
+   "uvec2"
+  ]
+ },
+ {
+  "i": 17,
+  "kind": "fs",
+  "len": 325,
+  "blocked": [
+   "ArrayTexture",
+   "flat",
+   "uint"
+  ]
+ },
+ {
+  "i": 18,
+  "kind": "vs",
+  "len": 416,
+  "blocked": [
+   "layoutLocation"
+  ]
+ },
+ {
+  "i": 19,
+  "kind": "fs",
+  "len": 1249,
+  "blocked": []
+ },
+ {
+  "i": 20,
+  "kind": "vs",
+  "len": 708,
+  "blocked": [
+   "flat",
+   "layoutLocation",
+   "texelFetch",
+   "uint",
+   "uvec2"
+  ]
+ },
+ {
+  "i": 21,
+  "kind": "fs",
+  "len": 281,
+  "blocked": [
+   "ArrayTexture",
+   "flat",
+   "uint"
+  ]
+ },
+ {
+  "i": 22,
+  "kind": "vs",
+  "len": 215,
+  "blocked": [
+   "layoutLocation"
+  ]
+ },
+ {
+  "i": 23,
+  "kind": "fs",
+  "len": 162,
+  "blocked": []
+ },
+ {
+  "i": 24,
+  "kind": "vs",
+  "len": 202,
+  "blocked": []
+ },
+ {
+  "i": 25,
+  "kind": "fs",
+  "len": 446,
+  "blocked": []
+ },
+ {
+  "i": 26,
+  "kind": "vs",
+  "len": 248,
+  "blocked": [
+   "layoutLocation"
+  ]
+ },
+ {
+  "i": 27,
+  "kind": "fs",
+  "len": 200,
+  "blocked": []
+ },
+ {
+  "i": 28,
+  "kind": "vs",
+  "len": 163,
+  "blocked": []
+ },
+ {
+  "i": 29,
+  "kind": "fs",
+  "len": 730,
+  "blocked": []
+ }
+]
